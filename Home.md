@@ -1,13 +1,28 @@
-# WESL: A Portable and Modular Superset of WGSL
+# WESL: Community Extended WGSL
 
-**Welcome to the user-friendly documentation page for WESL! 👋**
+WESL extends WebGPU's WGSL shading language.
 
-*This documentation is aimed at those who want to learn how to use WESL. The technical specification is available [on the main repo](https://github.com/wgsl-tooling-wg/wesl-spec).*
+WESL features are nominated by the community.
+The first features are available for you to use.
+currently: imports, libraries and conditional compilation.
 
-## What is WESL?
+```rs
+import super::util::transform;  // modularize your shader into separate files
+import random_wgsl::pcg_2u_3f;  // import shader libraries from npm/cargo
 
-WESL is:
-* A superset of WGSL, the WebGPU Shading Language, that allows developers to **compose shader modules** with features like **imports**, **generics**, and **conditional compilation**.
+fn myApp() {
+  @if(USE)
+}
+```
+
+
+## Easy to use
+
+WESL is fully WGSL compatible. WESL just adds a few things you probably want. (WESL is a superset language).
+
+* Install the package and See G
+
+* A superset of WGSL, the WebGPU Shading Language, that allows developers to **compose shader modules** with features like **imports**,  and **conditional compilation**.
 * A compiler that converts WESL files into valid WGSL code for use with WebGPU.
 * A suite of convenience tools, including a **Language Server** and a **Syntax Highlighter**. (Coming soon)
 
