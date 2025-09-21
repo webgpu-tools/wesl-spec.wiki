@@ -5,15 +5,15 @@ Wesl can be operated in a few different ways:
 * At build-time, using a [Vite Plugin][3] (JavaScript) or a [Build Script][4] (Rust).
 * At run-time, using the linker libraries.
 
-[wesl-rs][2] documentation: (TODO link)
+[wesl-rs][2] documentation: https://docs.rs/wesl/latest/wesl/
 
-# Using the standalone CLI
+## Using the standalone CLI
 
 * Install the CLI: `cargo install --git https://github.com/wgsl-tooling-wg/wesl-rs wesl-cli`
 * Compile a shader: `wesl compile <path/to/shader.wesl>`
 * Type `wesl --help` or visit the crate documentation (coming soon) for more configuration options.
 
-# Using `wesl-rs` at compile-time
+## Using `wesl-rs` at compile-time
 * Add [wesl-rs][2] to your build-dependencies: `cargo add --git https://github.com/wgsl-tooling-wg/wesl-rs --build wesl`
 * Create the file `build.rs` right next to your `Cargo.toml`.
 * Paste this content:
@@ -29,7 +29,7 @@ Wesl can be operated in a few different ways:
   const shader_string = include_wesl!("my_shader");
   ```
 
-# Using `wesl-rs` at run-time
+## Using `wesl-rs` at run-time
 * Add [wesl-rs][2] to your dependencies: `cargo add --git https://github.com/wgsl-tooling-wg/wesl-rs wesl`
 * Place your shader in `src/shaders/main.wesl`.
 * Paste this code where you want to access your shader string in Rust code:
@@ -41,7 +41,7 @@ Wesl can be operated in a few different ways:
       .to_string();
   ```
 
-# Next Steps
+## Next Steps
 
 Visit the [Authoring Shaders](Authoring-Shaders) page to learn how to write your first WESL shaders.
 
